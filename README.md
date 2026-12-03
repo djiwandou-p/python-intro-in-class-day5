@@ -53,3 +53,33 @@ gunakan `python -m pip install --upgrade pip` untuk upgrade pip (hanya jika dibu
 1. Masuk ke level sesuai kemampuan pembelajar.
 2. Kerjakan `exercises/` sebelum melihat `solutions/`.
 3. Jalankan test dengan `pytest` pada level 2 dan 3.
+
+## Struktur Project
+
+```
+python-oop-basic-classes-methods/
+├── README.md
+├── .gitignore
+├── level-0/
+│   ├── requirements.txt
+│   ├── .gitignore
+│   ├── case_1_kue.py
+│   └── case_2_kartu_member.py
+├── level-1/
+│   ├── requirements.txt
+│   ├── .gitignore
+│   ├── case_1_product.py
+│   └── case_2_student.py
+├── level-2/
+│   ├── requirements.txt
+│   ├── .gitignore
+│   ├── case_1_cart.py
+│   ├── case_2_library.py
+│   └── test_level2.py
+└── level-3/
+    ├── requirements.txt
+    ├── .gitignore
+    ├── case_1_order_snapshot.py
+    ├── case_2_inventory_service.py
+    └── test_level3.py
+```
