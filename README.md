@@ -1,8 +1,9 @@
-# Python OOP: Basic Classes and Methods
+# python-intro-in-class-day5
 
-Repository pembelajaran **Python Object-Oriented Programming (OOP): Basic Classes and Methods**, disusun dari materi live session *RevoU SE Python Class 5*.
+Repository pembelajaran **Python Object-Oriented Programming (OOP): Basic Classes and Methods**
 
 Fokus materi:
+
 - Perbedaan dictionary dan class
 - Konsep OOP: class, object/instance, attribute, method
 - `__init__`, `self`, dan independensi antar instance
@@ -12,12 +13,12 @@ Fokus materi:
 
 ## Struktur level
 
-| Level | Target pembelajar | Fokus |
-|---|---|---|
-| `level-0-non-tech` | Non-tech background | Analogi, konsep, contoh sehari-hari, Python sangat dasar |
-| `level-1-associate-junior` | Career switcher / associate junior | Menulis class pertama, `__init__`, `self`, method dasar |
-| `level-2-junior` | Junior software engineer | Method yang mengubah state, composition, validasi, mini project |
-| `level-3-mid-level` | Mid-level engineer | Desain class, immutability, dataclass, type hints, testing, refactor |
+| Level                      | Target pembelajar                  | Fokus                                                                |
+| -------------------------- | ---------------------------------- | -------------------------------------------------------------------- |
+| `level-0-non-tech`         | Non-tech background                | Analogi, konsep, contoh sehari-hari, Python sangat dasar             |
+| `level-1-associate-junior` | Career switcher / associate junior | Menulis class pertama, `__init__`, `self`, method dasar              |
+| `level-2-junior`           | Junior software engineer           | Method yang mengubah state, composition, validasi, mini project      |
+| `level-3-mid-level`        | Mid-level engineer                 | Desain class, immutability, dataclass, type hints, testing, refactor |
 
 Setiap folder level memiliki `requirements.txt` dan `.gitignore` agar dapat menggunakan virtual environment sendiri.
 
@@ -34,28 +35,21 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Peta materi PDF
+tambahan untuk Windows PowerShell
 
-Materi PDF terdiri dari 22 halaman dan 13 langkah pembelajaran:
+```
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+.\.venv\Scripts\Activate.ps1
+```
 
-1. Warm-up: Dictionary vs. Class
-2. Apa itu Object-Oriented Programming?
-3. Mendefinisikan class: `__init__` dan `self`
-4. Membuat object: instance dan independensi
-5. Hands-On 1: `Product`
-6. Kuis tengah materi
-7. Instance methods
-8. Merancang tiga method `Product`
-9. Multiple classes: composition
-10. Hands-On 2: menambah method
-11. Kuis akhir materi
-12. Hands-On 3: sistem toko sederhana
-13. Wrap-up
+jika pip install -r requirements.txt failed `.\.venv\Scripts\python.exe -m pip install -r .\requirements.txt`
+
+gunakan `deactivate` untuk keluar dari venv
+
+gunakan `python -m pip install --upgrade pip` untuk upgrade pip (hanya jika dibutuhkan)
 
 ## Cara menggunakan repository
 
-1. Baca `COURSE_OUTLINE.md` untuk rencana kelas 2 jam 30 menit.
-2. Buka `SCRIPT_BAHASA_INDONESIA.md` untuk naskah instruktur.
-3. Masuk ke level sesuai kemampuan pembelajar.
-4. Kerjakan `exercises/` sebelum melihat `solutions/`.
-5. Jalankan test dengan `pytest` pada level 2 dan 3.
+1. Masuk ke level sesuai kemampuan pembelajar.
+2. Kerjakan `exercises/` sebelum melihat `solutions/`.
+3. Jalankan test dengan `pytest` pada level 2 dan 3.
